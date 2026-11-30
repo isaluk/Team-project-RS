@@ -16,4 +16,4 @@
    Ссылка на репозиторий: https://github.com/isaluk/Team-project-RS
    Ссылка на доску задач: https://github.com/users/isaluk/projects/1
 
-4. Ссылка на интервью в роли кандидата:
+4. Ссылка на интервью в роли кандидата: https://youtu.be/FgrtPYMEvVs
